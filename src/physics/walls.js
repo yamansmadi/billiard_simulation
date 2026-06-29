@@ -8,7 +8,7 @@ import {
 /**
  * walls.js — cushion bounce (elastic reflection with restitution).
  */
-
+// hello
 export const TABLE_BOUNDS = {
   minX: -TABLE_LENGTH / 2 + BALL_RADIUS,
   maxX: TABLE_LENGTH / 2 - BALL_RADIUS,
